@@ -1,0 +1,2 @@
+Student:
+Learning the MERN Stack (MongoDB, Express.js, React, and Node.js) to build modern full-stack web applications.
